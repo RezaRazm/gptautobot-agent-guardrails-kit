@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "GPTAutoBot Agent Guardrails & ROI Kit"
+message: "If you use these AI agent guardrail schemas, operating playbooks, or LLM cost and ROI estimation CLIs, please cite this software."
+type: software
+version: "1.1.0"
+date-released: "2026-12-29"
+license: MIT
+url: "https://gptautobot.com/"
+repository-code: "https://github.com/RezaRazm/gptautobot-agent-guardrails-kit"
+abstract: >-
+  Open-source (MIT) Markdown operating specifications for AI phone receptionists
+  and shared WhatsApp/email triage, strict JSON Schema (Draft 2020-12) for
+  enquiry classification, and zero-dependency Node.js CLIs for modelling AI
+  automation payback and standard, cached, and batch LLM workflow API costs.
+authors:
+  - family-names: "Razm"
+    given-names: "Reza"
+    affiliation: "Hand On Web Ltd (GPTAutoBot)"
+keywords:
+  - ai-agents
+  - guardrails
+  - llm-cost-estimation
+  - finops
+  - json-schema
+  - workflow-automation
+  - roi-calculator
+identifiers:
+  - type: url
+    value: "https://gptautobot.com/"
+    description: "GPTAutoBot interactive AI automation calculators and playbooks"
+  - type: url
+    value: "https://gptautobot.com/tools/#api-cost-estimator"
+    description: "Browser-based LLM API Cost Estimator and Guardrail Policy Builder"
+  - type: url
+    value: "https://gptautobot.com/#roi-calculator"
+    description: "Browser-based AI Automation ROI and Payback Calculator"
