@@ -50,6 +50,7 @@ Small-business automation rarely achieves 100% deflection on day one. Accounting
 
 - **Archived software release (DOI):** [10.6084/m9.figshare.35510932.v1](https://doi.org/10.6084/m9.figshare.35510932.v1) on Springer Nature Figshare (`v1.1.0`)
 - **Open-source directory listing:** [GPTAutoBot Agent Guardrails Kit on LibHunt](https://www.libhunt.com/r/gptautobot-agent-guardrails-kit)
+- **Interactive 2026 LLM API cost chart:** [2026 LLM API Cost Benchmarks on Tableau Public](https://public.tableau.com/app/profile/gptautobot.benchmarks/viz/2026LLMAPICostBenchmarks-GPTAutoBot/Sheet1)
 - **Citation metadata:** See [`CITATION.cff`](CITATION.cff) or use GitHub's *Cite this repository* menu.
 
 ## License

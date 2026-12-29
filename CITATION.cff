@@ -41,3 +41,6 @@ identifiers:
   - type: url
     value: "https://www.libhunt.com/r/gptautobot-agent-guardrails-kit"
     description: "LibHunt open-source developer repository listing"
+  - type: url
+    value: "https://public.tableau.com/app/profile/gptautobot.benchmarks/viz/2026LLMAPICostBenchmarks-GPTAutoBot/Sheet1"
+    description: "Interactive 2026 LLM API cost benchmark visualization on Tableau Public"
