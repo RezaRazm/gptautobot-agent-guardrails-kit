@@ -1,0 +1,41 @@
+{
+  "title": "GPTAutoBot Agent Guardrails & ROI Kit",
+  "description": "Open-source (MIT) Markdown operating specifications for AI phone receptionists and shared WhatsApp/email triage, strict JSON Schema (Draft 2020-12) for enquiry classification, and zero-dependency Node.js CLIs for modelling AI automation payback and standard/cached/batch LLM workflow API costs.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Razm, Reza",
+      "affiliation": "Hand On Web Ltd (GPTAutoBot)"
+    }
+  ],
+  "keywords": [
+    "AI agents",
+    "guardrails",
+    "workflow automation",
+    "LLM cost estimation",
+    "JSON Schema",
+    "small business automation",
+    "ROI calculator"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://gptautobot.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://gptautobot.com/#roi-calculator",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://gptautobot.com/tools/#api-cost-estimator",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "other"
+    }
+  ]
+}
