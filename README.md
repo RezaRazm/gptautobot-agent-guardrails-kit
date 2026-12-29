@@ -1,6 +1,7 @@
 # GPTAutoBot Agent Guardrails & ROI Kit
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI: 10.6084/m9.figshare.35510932.v1](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35510932.v1-blue.svg)](https://doi.org/10.6084/m9.figshare.35510932.v1)
 [![Node.js: Zero Dependencies](https://img.shields.io/badge/Node.js-Zero%20Dependencies-2ea44f.svg)](package.json)
 [![JSON Schema: Draft 2020-12](https://img.shields.io/badge/JSON%20Schema-Draft%202020--12-0969da.svg)](schemas/enquiry-triage.schema.json)
 
@@ -44,6 +45,12 @@ npm test
 ## Why keep review hours in the ROI math
 
 Small-business automation rarely achieves 100% deflection on day one. Accounting for loaded hourly staff cost (wages plus payroll overhead), realistic 60% to 75% automation share, and 2 to 5 hours per month of transcript quality review keeps payback estimates grounded before buying software.
+
+## Archival DOI & developer listings
+
+- **Archived software release (DOI):** [10.6084/m9.figshare.35510932.v1](https://doi.org/10.6084/m9.figshare.35510932.v1) on Springer Nature Figshare (`v1.1.0`)
+- **Open-source directory listing:** [GPTAutoBot Agent Guardrails Kit on LibHunt](https://www.libhunt.com/r/gptautobot-agent-guardrails-kit)
+- **Citation metadata:** See [`CITATION.cff`](CITATION.cff) or use GitHub's *Cite this repository* menu.
 
 ## License
 

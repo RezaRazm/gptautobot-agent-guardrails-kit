@@ -36,6 +36,12 @@
       "relation": "isDocumentedBy",
       "scheme": "url",
       "resource_type": "other"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.35510932.v1",
+      "relation": "isIdenticalTo",
+      "scheme": "doi",
+      "resource_type": "software"
     }
   ]
 }

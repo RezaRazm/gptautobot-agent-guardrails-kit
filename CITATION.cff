@@ -5,6 +5,7 @@ type: software
 version: "1.1.0"
 date-released: "2026-12-29"
 license: MIT
+doi: "10.6084/m9.figshare.35510932.v1"
 url: "https://gptautobot.com/"
 repository-code: "https://github.com/RezaRazm/gptautobot-agent-guardrails-kit"
 abstract: >-
@@ -25,6 +26,9 @@ keywords:
   - workflow-automation
   - roi-calculator
 identifiers:
+  - type: doi
+    value: "10.6084/m9.figshare.35510932.v1"
+    description: "Archived software release on Springer Nature Figshare"
   - type: url
     value: "https://gptautobot.com/"
     description: "GPTAutoBot interactive AI automation calculators and playbooks"
@@ -34,3 +38,6 @@ identifiers:
   - type: url
     value: "https://gptautobot.com/#roi-calculator"
     description: "Browser-based AI Automation ROI and Payback Calculator"
+  - type: url
+    value: "https://www.libhunt.com/r/gptautobot-agent-guardrails-kit"
+    description: "LibHunt open-source developer repository listing"
