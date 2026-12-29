@@ -1,0 +1,12 @@
+{
+  "name": "gptautobot-agent-guardrails-kit",
+  "version": "1.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Open-source AI agent guardrail specs, strict enquiry triage JSON schema, ROI calculator CLI, and LLM API cost estimator CLI.",
+  "scripts": {
+    "roi": "node scripts/roi-calculator.mjs",
+    "cost": "node scripts/llm-cost-estimator.mjs",
+    "test": "node scripts/verify.mjs"
+  }
+}

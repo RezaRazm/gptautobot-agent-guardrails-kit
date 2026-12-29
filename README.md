@@ -1,27 +1,40 @@
 # GPTAutoBot Agent Guardrails & ROI Kit
 
-Open-source Markdown operating policies, strict JSON triage schemas, and a transparent Node.js ROI formula for small businesses deploying AI phone receptionists, WhatsApp queues, and shared-inbox workflows.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Node.js: Zero Dependencies](https://img.shields.io/badge/Node.js-Zero%20Dependencies-2ea44f.svg)](package.json)
+[![JSON Schema: Draft 2020-12](https://img.shields.io/badge/JSON%20Schema-Draft%202020--12-0969da.svg)](schemas/enquiry-triage.schema.json)
+
+Open-source Markdown operating policies, strict JSON enquiry-triage schemas, and zero-dependency Node.js CLIs for calculating AI automation payback and LLM workflow API spend.
 
 Published by [GPTAutoBot](https://gptautobot.com/) (maintained by Hand On Web Ltd, Chester, UK).
 
 ## What is inside
 
-| File | Purpose | Interactive web version |
+| File | Purpose | Web guide or browser tool |
 |---|---|---|
 | `guardrail-templates/phone-receptionist.md` | Disclosure, tool allowlist, blocked actions, and warm SIP transfer checks for voice agents | [AI phone receptionist evaluation guide](https://gptautobot.com/guides/ai-phone-receptionists-small-business/) |
 | `guardrail-templates/whatsapp-email-triage.md` | 14-day draft-only rollout plan and confidence gating for shared inboxes and WhatsApp | [WhatsApp and email triage guide](https://gptautobot.com/guides/whatsapp-email-triage-automation/) |
 | `schemas/enquiry-triage.schema.json` | Strict JSON Schema (`additionalProperties: false`) for pre-reply intent classification | [Repeatable prompt workflows guide](https://gptautobot.com/guides/prompt-workflows-repeatable-operations/) |
 | `scripts/roi-calculator.mjs` | Zero-dependency Node CLI calculating net monthly savings, QA overhead, and payback months | [Interactive AI automation ROI calculator](https://gptautobot.com/#roi-calculator) |
+| `scripts/llm-cost-estimator.mjs` | Zero-dependency Node CLI comparing standard, prompt-cached, and 50%-off batch API token costs | [LLM workflow API cost estimator](https://gptautobot.com/tools/#api-cost-estimator) |
+| `scripts/verify.mjs` | Self-test script validating the JSON schema and both CLIs (`npm test`) | [Production chatbot failure modes](https://gptautobot.com/guides/comparing-ai-chatbot-tools-2026/) |
 
 ## Quick start
 
-Run the ROI formula locally with your own team numbers:
+Run both calculators locally (Node 18+, zero `npm install` needed):
 
 ```bash
+# 1. Model workflow payback (including loaded wages and monthly QA review hours)
 node scripts/roi-calculator.mjs --daily=45 --minutes=4.5 --auto=68 --hourly=22 --days=22 --tool=180 --setup=950 --qa=3
+
+# 2. Estimate monthly LLM API spend across standard, prompt-cached, or batch modes
+node scripts/llm-cost-estimator.mjs --daily=120 --days=26 --in=1800 --out=350 --inRate=0.15 --outRate=0.60 --mode=cached
+
+# 3. Run built-in self-tests
+npm test
 ```
 
-Or customize your own policy specification and token spend directly in the browser with no sign-up:
+## Free browser utilities (zero sign-up)
 
 - [Agent guardrail and escalation spec builder](https://gptautobot.com/tools/#spec-builder)
 - [LLM workflow API cost estimator](https://gptautobot.com/tools/#api-cost-estimator)
